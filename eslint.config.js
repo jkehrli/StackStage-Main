@@ -29,10 +29,17 @@ export default [
       ...react.configs['jsx-runtime'].rules,
       ...reactHooks.configs.recommended.rules,
       'react/jsx-no-target-blank': 'off',
+      // The project doesn't use PropTypes; this rule flagged 1,400+ false errors
+      'react/prop-types': 'off',
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
       ],
     },
+  },
+  {
+    // Build config files run in Node, not the browser
+    files: ['*.config.js'],
+    languageOptions: { globals: { ...globals.node } },
   },
 ]

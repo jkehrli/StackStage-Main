@@ -16,13 +16,12 @@ The app will be available at **http://localhost:5173**
 
 ## 📱 Demo Mode
 
-The app is currently running in **demo mode** with mock authentication and data:
+The app runs in **demo mode** with mock data and no sign-in:
 
-### Mock Authentication
-- Click any "Get Started" or "Sign In" button
-- You'll be automatically logged in as a demo user
-- No credentials required - authentication is stored in localStorage
-- Click "Logout" to clear the session
+- Every page is open. "Get Started" goes straight to onboarding.
+- Onboarding answers are saved in the browser (localStorage key `stackstage_demo_user_data`).
+- "Logout" in the app sidebar clears the demo session flag and returns to the home page.
+- Refreshing the browser on any page returns you to the home page. This is deliberate demo behavior in `src/pages/Layout.jsx`.
 
 ### Demo User Info
 - **Email**: demo@stackstage.com
@@ -33,7 +32,7 @@ The app is currently running in **demo mode** with mock authentication and data:
 ## 🏗️ Architecture
 
 - **Frontend**: React 18 + Vite
-- **Routing**: React Router v7 (34 pages)
+- **Routing**: React Router v7 (`src/router.jsx`): 33 pages wrapped in `src/pages/Layout.jsx`, which supplies the app sidebar, the public site header and the shared styles. Pages load on demand.
 - **UI Components**: Radix UI + Tailwind CSS + shadcn/ui
 - **Authentication**: Mock localStorage-based (ready for backend integration)
 - **Data**: Mock data and hardcoded examples
@@ -84,7 +83,7 @@ To add a real backend:
 - **Stack Assessment**: Tech stack evaluation
 - **Community**: Peer validation network
 - **Vendor Dashboard**: Vendor deal management
-- And 27+ more pages...
+- And 26 more; `src/router.jsx` lists every page
 
 ## 🎨 Tech Stack
 
