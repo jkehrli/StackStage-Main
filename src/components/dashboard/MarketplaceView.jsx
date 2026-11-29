@@ -78,7 +78,7 @@ const MarketplaceView = () => {
                   <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-4">
                     <div className="flex items-center gap-3">
                       <img 
-                        src={`https://logo.clearbit.com/${vendor.name.toLowerCase().replace(' ', '')}.com`} 
+                        src={`https://www.google.com/s2/favicons?sz=64&domain=${vendor.name.toLowerCase().replace(' ', '')}.com`} 
                         alt={`${vendor.name} logo`} 
                         className="w-10 h-10 rounded-lg bg-white p-1 flex-shrink-0" 
                       />
@@ -154,7 +154,7 @@ const MarketplaceView = () => {
                 </p>
                 <div className="flex items-center gap-3 p-3 border border-slate-700 rounded-lg bg-slate-800">
                   <img 
-                    src={`https://logo.clearbit.com/${selectedVendor.name.toLowerCase().replace(' ', '')}.com`} 
+                    src={`https://www.google.com/s2/favicons?sz=64&domain=${selectedVendor.name.toLowerCase().replace(' ', '')}.com`} 
                     alt={`${selectedVendor.name} logo`} 
                     className="w-8 h-8 rounded-lg bg-white p-1" 
                   />
@@ -199,7 +199,7 @@ const MarketplaceView = () => {
                 </p>
                 <div className="flex items-center gap-3 p-3 border border-slate-700 rounded-lg bg-slate-800">
                   <img 
-                    src={`https://logo.clearbit.com/${selectedVendor.name.toLowerCase().replace(' ', '')}.com`} 
+                    src={`https://www.google.com/s2/favicons?sz=64&domain=${selectedVendor.name.toLowerCase().replace(' ', '')}.com`} 
                     alt={`${selectedVendor.name} logo`} 
                     className="w-8 h-8 rounded-lg bg-white p-1" 
                   />

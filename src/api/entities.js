@@ -10,15 +10,32 @@ const MOCK_USER = {
   createdAt: new Date().toISOString(),
 };
 
+// Answers saved by the onboarding flow (see updateMyUserData below).
+const USER_DATA_KEY = 'stackstage_demo_user_data';
+const readUserData = () => {
+  try {
+    return JSON.parse(localStorage.getItem(USER_DATA_KEY)) || {};
+  } catch {
+    return {};
+  }
+};
+
 // Mock authentication implementation
 export const User = {
   // Check if user is logged in
   me: async () => {
     const isLoggedIn = localStorage.getItem('stackstage_demo_user');
     if (isLoggedIn) {
-      return MOCK_USER;
+      return { ...MOCK_USER, ...readUserData() };
     }
     throw new Error('Not authenticated');
+  },
+
+  // Save fields on the current user (the Base44 SDK method Onboarding calls)
+  updateMyUserData: async (data) => {
+    const merged = { ...readUserData(), ...data };
+    localStorage.setItem(USER_DATA_KEY, JSON.stringify(merged));
+    return { ...MOCK_USER, ...merged };
   },
 
   // Mock login - just sets a flag in localStorage

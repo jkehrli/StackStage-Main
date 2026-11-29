@@ -1,172 +1,78 @@
-import { createBrowserRouter } from 'react-router-dom';
+import { lazy, Suspense } from 'react';
+import { createBrowserRouter, Outlet, useLocation } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
-
-// Import all pages
+import Layout from '@/pages/Layout';
 import Landing from '@/pages/index';
-import Dashboard from '@/pages/Dashboard';
-import Marketplace from '@/pages/Marketplace';
-import Onboarding from '@/pages/Onboarding';
-import StackAssessment from '@/pages/StackAssessment';
-import StackPlanner from '@/pages/StackPlanner';
-import StackExchange from '@/pages/StackExchange';
-import StackChannels from '@/pages/StackChannels';
-import Community from '@/pages/Community';
-import CommunityPost from '@/pages/CommunityPost';
-import StackStageCrew from '@/pages/StackStageCrew';
-import BuyerPrivacyPolicy from '@/pages/BuyerPrivacyPolicy';
-import VendorDashboard from '@/pages/VendorDashboard';
-import VendorLanding from '@/pages/VendorLanding';
-import YourLineup from '@/pages/YourLineup';
-import FitSignal from '@/pages/FitSignal';
-import DealHub from '@/pages/DealHub';
-import StackIntel from '@/pages/StackIntel';
-import TimingLens from '@/pages/TimingLens';
-import NudgeCenter from '@/pages/NudgeCenter';
-import BuyerFeedbackSummary from '@/pages/BuyerFeedbackSummary';
-import Settings from '@/pages/Settings';
-import Pricing from '@/pages/Pricing';
-import Product from '@/pages/Product';
-import Company from '@/pages/Company';
-import Blog from '@/pages/Blog';
-import HowItWorks from '@/pages/HowItWorks';
-import DeepStackPlan from '@/pages/DeepStackPlan';
-import NotionDeepStackPlan from '@/pages/NotionDeepStackPlan';
-import SlackDeepStackPlan from '@/pages/SlackDeepStackPlan';
-import SalesforceDeepStackPlan from '@/pages/SalesforceDeepStackPlan';
-import DealSync from '@/pages/DealSync';
-import VendorTagging from '@/pages/VendorTagging';
+
+// Every page except the landing page loads on demand, so the first visit
+// downloads only the shell and the page being opened.
+const PAGES = {
+  Dashboard: lazy(() => import('@/pages/Dashboard')),
+  Marketplace: lazy(() => import('@/pages/Marketplace')),
+  Onboarding: lazy(() => import('@/pages/Onboarding')),
+  StackAssessment: lazy(() => import('@/pages/StackAssessment')),
+  StackPlanner: lazy(() => import('@/pages/StackPlanner')),
+  StackExchange: lazy(() => import('@/pages/StackExchange')),
+  StackChannels: lazy(() => import('@/pages/StackChannels')),
+  Community: lazy(() => import('@/pages/Community')),
+  CommunityPost: lazy(() => import('@/pages/CommunityPost')),
+  StackStageCrew: lazy(() => import('@/pages/StackStageCrew')),
+  BuyerPrivacyPolicy: lazy(() => import('@/pages/BuyerPrivacyPolicy')),
+  VendorDashboard: lazy(() => import('@/pages/VendorDashboard')),
+  VendorLanding: lazy(() => import('@/pages/VendorLanding')),
+  YourLineup: lazy(() => import('@/pages/YourLineup')),
+  FitSignal: lazy(() => import('@/pages/FitSignal')),
+  DealHub: lazy(() => import('@/pages/DealHub')),
+  StackIntel: lazy(() => import('@/pages/StackIntel')),
+  TimingLens: lazy(() => import('@/pages/TimingLens')),
+  NudgeCenter: lazy(() => import('@/pages/NudgeCenter')),
+  BuyerFeedbackSummary: lazy(() => import('@/pages/BuyerFeedbackSummary')),
+  Settings: lazy(() => import('@/pages/Settings')),
+  Pricing: lazy(() => import('@/pages/Pricing')),
+  Product: lazy(() => import('@/pages/Product')),
+  Company: lazy(() => import('@/pages/Company')),
+  Blog: lazy(() => import('@/pages/Blog')),
+  HowItWorks: lazy(() => import('@/pages/HowItWorks')),
+  DeepStackPlan: lazy(() => import('@/pages/DeepStackPlan')),
+  NotionDeepStackPlan: lazy(() => import('@/pages/NotionDeepStackPlan')),
+  SlackDeepStackPlan: lazy(() => import('@/pages/SlackDeepStackPlan')),
+  SalesforceDeepStackPlan: lazy(() => import('@/pages/SalesforceDeepStackPlan')),
+  DealSync: lazy(() => import('@/pages/DealSync')),
+  VendorTagging: lazy(() => import('@/pages/VendorTagging')),
+};
+
+const NotFound = lazy(() => import('@/pages/NotFound'));
+
+// Same lookup the Base44 export used: the last path segment, matched to a
+// page name without regard to case. Layout picks the app shell, the
+// onboarding shell or the public site from this name.
+function currentPageName(pathname) {
+  const last = pathname.replace(/\/+$/, '').split('/').pop() || '';
+  if (!last) return 'index';
+  return Object.keys(PAGES).find((name) => name.toLowerCase() === last.toLowerCase()) || 'NotFound';
+}
+
+function RootLayout() {
+  const { pathname } = useLocation();
+  return (
+    <Layout currentPageName={currentPageName(pathname)}>
+      <Suspense fallback={null}>
+        <Outlet />
+      </Suspense>
+    </Layout>
+  );
+}
 
 export const router = createBrowserRouter([
   {
-    path: '/',
-    element: <Landing />,
-  },
-  {
-    path: createPageUrl('Dashboard'),
-    element: <Dashboard />,
-  },
-  {
-    path: createPageUrl('Marketplace'),
-    element: <Marketplace />,
-  },
-  {
-    path: createPageUrl('Onboarding'),
-    element: <Onboarding />,
-  },
-  {
-    path: createPageUrl('StackAssessment'),
-    element: <StackAssessment />,
-  },
-  {
-    path: createPageUrl('StackPlanner'),
-    element: <StackPlanner />,
-  },
-  {
-    path: createPageUrl('StackExchange'),
-    element: <StackExchange />,
-  },
-  {
-    path: createPageUrl('StackChannels'),
-    element: <StackChannels />,
-  },
-  {
-    path: createPageUrl('Community'),
-    element: <Community />,
-  },
-  {
-    path: createPageUrl('CommunityPost'),
-    element: <CommunityPost />,
-  },
-  {
-    path: createPageUrl('StackStageCrew'),
-    element: <StackStageCrew />,
-  },
-  {
-    path: createPageUrl('BuyerPrivacyPolicy'),
-    element: <BuyerPrivacyPolicy />,
-  },
-  {
-    path: createPageUrl('VendorDashboard'),
-    element: <VendorDashboard />,
-  },
-  {
-    path: createPageUrl('VendorLanding'),
-    element: <VendorLanding />,
-  },
-  {
-    path: createPageUrl('YourLineup'),
-    element: <YourLineup />,
-  },
-  {
-    path: createPageUrl('FitSignal'),
-    element: <FitSignal />,
-  },
-  {
-    path: createPageUrl('DealHub'),
-    element: <DealHub />,
-  },
-  {
-    path: createPageUrl('StackIntel'),
-    element: <StackIntel />,
-  },
-  {
-    path: createPageUrl('TimingLens'),
-    element: <TimingLens />,
-  },
-  {
-    path: createPageUrl('NudgeCenter'),
-    element: <NudgeCenter />,
-  },
-  {
-    path: createPageUrl('BuyerFeedbackSummary'),
-    element: <BuyerFeedbackSummary />,
-  },
-  {
-    path: createPageUrl('Settings'),
-    element: <Settings />,
-  },
-  {
-    path: createPageUrl('Pricing'),
-    element: <Pricing />,
-  },
-  {
-    path: createPageUrl('Product'),
-    element: <Product />,
-  },
-  {
-    path: createPageUrl('Company'),
-    element: <Company />,
-  },
-  {
-    path: createPageUrl('Blog'),
-    element: <Blog />,
-  },
-  {
-    path: createPageUrl('HowItWorks'),
-    element: <HowItWorks />,
-  },
-  {
-    path: createPageUrl('DeepStackPlan'),
-    element: <DeepStackPlan />,
-  },
-  {
-    path: createPageUrl('NotionDeepStackPlan'),
-    element: <NotionDeepStackPlan />,
-  },
-  {
-    path: createPageUrl('SlackDeepStackPlan'),
-    element: <SlackDeepStackPlan />,
-  },
-  {
-    path: createPageUrl('SalesforceDeepStackPlan'),
-    element: <SalesforceDeepStackPlan />,
-  },
-  {
-    path: createPageUrl('DealSync'),
-    element: <DealSync />,
-  },
-  {
-    path: createPageUrl('VendorTagging'),
-    element: <VendorTagging />,
+    element: <RootLayout />,
+    children: [
+      { path: '/', element: <Landing /> },
+      ...Object.entries(PAGES).map(([name, Page]) => ({
+        path: createPageUrl(name),
+        element: <Page />,
+      })),
+      { path: '*', element: <NotFound /> },
+    ],
   },
 ]);

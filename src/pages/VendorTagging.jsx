@@ -108,7 +108,7 @@ export default function VendorTagging() {
                             onClick={() => setSelectedVendorId(vendor.id)}
                             className={`w-full text-left p-3 rounded-lg transition-colors duration-200 flex items-center gap-3 ${selectedVendorId === vendor.id ? 'bg-sky-500/20' : 'hover:bg-slate-800/50'}`}
                         >
-                            <img src={`https://logo.clearbit.com/${vendor.name.toLowerCase().replace(' ', '')}.com`} alt={`${vendor.name} logo`} className="w-8 h-8 rounded-lg bg-white p-1" />
+                            <img src={`https://www.google.com/s2/favicons?sz=64&domain=${vendor.name.toLowerCase().replace(' ', '')}.com`} alt={`${vendor.name} logo`} className="w-8 h-8 rounded-lg bg-white p-1" />
                             <div>
                                 <p className={`font-semibold ${selectedVendorId === vendor.id ? 'text-sky-300' : 'text-white'}`}>{vendor.name}</p>
                                 <p className="text-sm text-slate-400">{vendor.category}</p>

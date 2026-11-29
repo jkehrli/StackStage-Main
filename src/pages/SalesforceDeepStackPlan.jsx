@@ -329,7 +329,7 @@ export default function SalesforceDeepStackPlan() {
   const salesforceData = {
     name: 'Salesforce Sales Cloud',
     tagline: 'Enterprise CRM Platform',
-    logo: 'https://logo.clearbit.com/salesforce.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com',
     matchScore: 94,
     highlights: [
       'Increase sales productivity by 35% with automated lead routing and opportunity management workflows.',
@@ -343,12 +343,12 @@ export default function SalesforceDeepStackPlan() {
       'Mobile-first design for sales team productivity on-the-go.',
     ],
     integrations: [
-      { name: 'Pardot', logo: 'https://logo.clearbit.com/pardot.com' },
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
-      { name: 'DocuSign', logo: 'https://logo.clearbit.com/docusign.com' },
-      { name: 'Mailchimp', logo: 'https://logo.clearbit.com/mailchimp.com' },
-      { name: 'Zoom', logo: 'https://logo.clearbit.com/zoom.us' },
-      { name: 'LinkedIn Sales Navigator', logo: 'https://logo.clearbit.com/linkedin.com' },
+      { name: 'Pardot', logo: 'https://www.google.com/s2/favicons?sz=64&domain=pardot.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
+      { name: 'DocuSign', logo: 'https://www.google.com/s2/favicons?sz=64&domain=docusign.com' },
+      { name: 'Mailchimp', logo: 'https://www.google.com/s2/favicons?sz=64&domain=mailchimp.com' },
+      { name: 'Zoom', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zoom.us' },
+      { name: 'LinkedIn Sales Navigator', logo: 'https://www.google.com/s2/favicons?sz=64&domain=linkedin.com' },
     ],
     security: [
       'Enterprise-grade security with Shield Platform Encryption',

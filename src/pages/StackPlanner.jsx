@@ -15,14 +15,14 @@ import CopilotSuggestion from '@/components/ai/CopilotSuggestion';
 // and updated 'logoUrl' to 'logo' and 'problems' to 'description'.
 const initialStack = {
   "Collaboration Tools": [
-  { id: 1, name: 'Slack', logo: 'https://logo.clearbit.com/slack.com', status: 'Keep', description: 'Usage down 20% in last 90 days. Multiple teams report channel fatigue.' },
-  { id: 2, name: 'Microsoft Teams', logo: 'https://logo.clearbit.com/teams.microsoft.com', status: 'Keep', description: 'Primary tool for Engineering dept.' },
+  { id: 1, name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com', status: 'Keep', description: 'Usage down 20% in last 90 days. Multiple teams report channel fatigue.' },
+  { id: 2, name: 'Microsoft Teams', logo: 'https://www.google.com/s2/favicons?sz=64&domain=teams.microsoft.com', status: 'Keep', description: 'Primary tool for Engineering dept.' },
   { id: 3, name: 'GAP: Project Management', logo: null, status: 'Must Have', description: 'No centralized project tracking. Tasks are missed in chat.' }],
 
   "Sales & CRM": [
-  { id: 4, name: 'Salesforce', logo: 'https://logo.clearbit.com/salesforce.com', status: 'Keep', description: 'Source of truth, but complex reporting.' },
-  { id: 5, name: 'Gong', logo: 'https://logo.clearbit.com/gong.io', status: 'Replace', description: 'High cost, overlapping features with new tools.' },
-  { id: 6, name: 'ZoomInfo', logo: 'https://logo.clearbit.com/zoominfo.com', status: 'Nice to Have', description: 'Data accuracy has been declining.' }],
+  { id: 4, name: 'Salesforce', logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com', status: 'Keep', description: 'Source of truth, but complex reporting.' },
+  { id: 5, name: 'Gong', logo: 'https://www.google.com/s2/favicons?sz=64&domain=gong.io', status: 'Replace', description: 'High cost, overlapping features with new tools.' },
+  { id: 6, name: 'ZoomInfo', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zoominfo.com', status: 'Nice to Have', description: 'Data accuracy has been declining.' }],
 
   "AI Tools": [
   { id: 7, name: 'GAP: Conversational AI', logo: null, status: 'Must Have', description: 'Support team overwhelmed with repetitive questions.' }]
@@ -499,7 +499,7 @@ export default function StackPlanner() {
                   <Label htmlFor="tool-logo" className="text-slate-300">Tool Logo URL (optional)</Label>
                   <Input
                 id="tool-logo"
-                placeholder="e.g., https://logo.clearbit.com/asana.com"
+                placeholder="e.g., https://www.google.com/s2/favicons?sz=64&domain=asana.com"
                 value={toolForm.logo}
                 onChange={handleToolFormChange}
                 className="bg-slate-800 border-slate-700 text-white" />

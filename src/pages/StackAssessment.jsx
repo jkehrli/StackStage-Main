@@ -39,7 +39,7 @@ const mockRecommendations = [
   {
     id: 1,
     toolName: 'HubSpot Marketing Hub',
-    logo: 'https://logo.clearbit.com/hubspot.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=hubspot.com',
     tagline: 'All-in-one marketing automation for growing teams',
     matchScore: 96,
     category: 'Marketing Automation',
@@ -78,7 +78,7 @@ const mockRecommendations = [
   {
     id: 2,
     toolName: 'Intercom',
-    logo: 'https://logo.clearbit.com/intercom.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=intercom.com',
     tagline: 'Customer messaging platform that grows with you',
     matchScore: 92,
     category: 'Customer Support',
@@ -117,7 +117,7 @@ const mockRecommendations = [
   {
     id: 3,
     toolName: 'Notion',
-    logo: 'https://logo.clearbit.com/notion.so',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=notion.so',
     tagline: 'All-in-one workspace for notes, docs, and collaboration',
     matchScore: 89,
     category: 'Collaboration',
@@ -156,7 +156,7 @@ const mockRecommendations = [
   {
     id: 4,
     toolName: 'Okta',
-    logo: 'https://logo.clearbit.com/okta.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=okta.com',
     tagline: 'Identity and access management for the enterprise',
     matchScore: 85,
     category: 'Security & Compliance',
@@ -195,7 +195,7 @@ const mockRecommendations = [
   {
     id: 5,
     toolName: 'Gong.io',
-    logo: 'https://logo.clearbit.com/gong.io',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=gong.io',
     tagline: 'Revenue intelligence platform that captures and understands every customer interaction',
     matchScore: 82,
     category: 'Sales Intelligence',

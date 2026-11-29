@@ -218,7 +218,7 @@ const PublicLayout = ({ children }) => {
 };
 
 export default function Layout({ children, currentPageName }) {
-  const appPages = ["Dashboard", "StackPlanner", "DealHub", "Settings", "StackExchange", "StackStageCrew", "Marketplace", "DeepStackPlan", "SalesforceDeepStackPlan", "SlackDeepStackPlan", "NotionDeepStackPlan", "Community", "CommunityPost", "VendorTagging", "FitSignal", "StackIntel", "TimingLens", "NudgeCenter", "YourLineup", "VendorDashboard", "BuyerFeedbackSummary", "BuyerPrivacyPolicy", "Recommendations", "StackAssessment", "StackChannels"]; // Changed "DealSync" to "DealHub"
+  const appPages = ["Dashboard", "StackPlanner", "DealHub", "DealSync", "Settings", "StackExchange", "StackStageCrew", "Marketplace", "DeepStackPlan", "SalesforceDeepStackPlan", "SlackDeepStackPlan", "NotionDeepStackPlan", "Community", "CommunityPost", "VendorTagging", "FitSignal", "StackIntel", "TimingLens", "NudgeCenter", "YourLineup", "VendorDashboard", "BuyerFeedbackSummary", "BuyerPrivacyPolicy", "StackAssessment", "StackChannels"];
   const publicPages = ["index", "Product", "HowItWorks", "Pricing", "Blog", "Company", "VendorLanding"];
   const onboardingPages = ["Onboarding"];
 
