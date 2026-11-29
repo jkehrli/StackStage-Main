@@ -133,8 +133,8 @@ export default function Pricing() {
                   buttonLink = createPageUrl("Waitlist"); 
                   break;
                 case "Vendors & Partners":
-                  // Assuming 'VendorHub' is a valid page name for createPageUrl
-                  buttonLink = createPageUrl("VendorHub"); 
+                  // The "Vendor Hub" page is VendorDashboard
+                  buttonLink = createPageUrl("VendorDashboard");
                   break;
                 default:
                   buttonLink = "#"; // Fallback for unexpected plan names
