@@ -535,7 +535,7 @@ export default function Settings() {
             <div key={key} className="flex items-center justify-between p-4 border border-slate-700 rounded-lg">
               <div className="flex items-center gap-3">
                 <img
-                  src={`https://logo.clearbit.com/${key === 'teams' ? 'microsoft' : key}.com`}
+                  src={`https://www.google.com/s2/favicons?sz=64&domain=${key === 'teams' ? 'microsoft' : key}.com`}
                   alt={`${key} logo`}
                   className="w-8 h-8 rounded-lg bg-white p-1" />
 

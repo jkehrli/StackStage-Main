@@ -199,8 +199,14 @@ const VendorCard = ({ vendor, onCompare, onShortlist, onSend }) => (
             alt={`${vendor.name} logo`}
             className="w-12 h-12 bg-white p-1 rounded-md"
             onError={(e) => {
-              e.currentTarget.src = `https://via.placeholder.com/48/FFFFFF/0F172A?text=${vendor.name.charAt(0)}`;
-              e.currentTarget.onerror = null;
+              // Fall back once to a local initial tile. (Clearing img.onerror does not
+              // detach a React handler, so the old placeholder.com fallback retried forever.)
+              const img = e.currentTarget;
+              if (img.dataset.fallback) return;
+              img.dataset.fallback = "1";
+              img.src = `data:image/svg+xml;utf8,${encodeURIComponent(
+                `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"><rect width="48" height="48" fill="#FFFFFF"/><text x="24" y="31" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0F172A">${vendor.name.charAt(0)}</text></svg>`
+              )}`;
             }}
           />
           <div>
@@ -248,12 +254,12 @@ export default function Marketplace() {
   ];
 
   const vendors = [
-    { name: 'Salesforce', logo: 'https://logo.clearbit.com/salesforce.com', category: 'CRM', rating: 4.8, description: 'The global leader in CRM, empowering companies to connect with their customers in a whole new way.', tags: ['Enterprise', 'High-Maturity'] },
-    { name: 'HubSpot', logo: 'https://logo.clearbit.com/hubspot.com', category: 'Marketing', rating: 4.6, description: 'Marketing, sales, and service software that helps your business grow without compromise.', tags: ['Mid-Market', 'Growth Stage'] },
-    { name: 'Intercom', logo: 'https://logo.clearbit.com/intercom.com', category: 'Support', rating: 4.7, description: 'The only complete Customer Service solution that provides a seamless, personalized experience.', tags: ['SMB', 'Early Stage'] },
-    { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com', category: 'Collaboration', rating: 4.9, description: 'The collaboration hub that brings the right people, information, and tools together to get work done.', tags: ['All Stages', 'High-Adoption'] },
-    { name: 'Notion', logo: 'https://logo.clearbit.com/notion.so', category: 'Productivity', rating: 4.5, description: 'The all-in-one workspace for your notes, tasks, wikis, and databases.', tags: ['SMB', 'Productivity'] },
-    { name: 'Jira', logo: 'https://logo.clearbit.com/atlassian.com', category: 'DevOps', rating: 4.4, description: 'The #1 software development tool used by agile teams to plan, track, and release great software.', tags: ['Enterprise', 'Engineering'] }
+    { name: 'Salesforce', logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com', category: 'CRM', rating: 4.8, description: 'The global leader in CRM, empowering companies to connect with their customers in a whole new way.', tags: ['Enterprise', 'High-Maturity'] },
+    { name: 'HubSpot', logo: 'https://www.google.com/s2/favicons?sz=64&domain=hubspot.com', category: 'Marketing', rating: 4.6, description: 'Marketing, sales, and service software that helps your business grow without compromise.', tags: ['Mid-Market', 'Growth Stage'] },
+    { name: 'Intercom', logo: 'https://www.google.com/s2/favicons?sz=64&domain=intercom.com', category: 'Support', rating: 4.7, description: 'The only complete Customer Service solution that provides a seamless, personalized experience.', tags: ['SMB', 'Early Stage'] },
+    { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com', category: 'Collaboration', rating: 4.9, description: 'The collaboration hub that brings the right people, information, and tools together to get work done.', tags: ['All Stages', 'High-Adoption'] },
+    { name: 'Notion', logo: 'https://www.google.com/s2/favicons?sz=64&domain=notion.so', category: 'Productivity', rating: 4.5, description: 'The all-in-one workspace for your notes, tasks, wikis, and databases.', tags: ['SMB', 'Productivity'] },
+    { name: 'Jira', logo: 'https://www.google.com/s2/favicons?sz=64&domain=atlassian.com', category: 'DevOps', rating: 4.4, description: 'The #1 software development tool used by agile teams to plan, track, and release great software.', tags: ['Enterprise', 'Engineering'] }
   ];
 
   const filteredVendors = vendors.filter(v =>

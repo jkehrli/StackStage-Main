@@ -38,7 +38,7 @@ const deepStackExamples = [
   {
     id: 'hubspot',
     name: 'HubSpot Marketing Hub',
-    logo: 'https://logo.clearbit.com/hubspot.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=hubspot.com',
     tagline: 'Marketing Automation Platform',
     matchScore: 96,
     highlights: [
@@ -53,10 +53,10 @@ const deepStackExamples = [
       'Multi-channel campaign management (email, social, ads).',
     ],
     integrations: [
-      { name: 'Salesforce CRM', logo: 'https://logo.clearbit.com/salesforce.com' },
-      { name: 'Shopify', logo: 'https://logo.clearbit.com/shopify.com' },
-      { name: 'Zendesk', logo: 'https://logo.clearbit.com/zendesk.com' },
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
+      { name: 'Salesforce CRM', logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com' },
+      { name: 'Shopify', logo: 'https://www.google.com/s2/favicons?sz=64&domain=shopify.com' },
+      { name: 'Zendesk', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zendesk.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
     ],
     security: [
       'SOC 2 Type II Compliance',
@@ -76,7 +76,7 @@ const deepStackExamples = [
   {
     id: 'salesforce',
     name: 'Salesforce Sales Cloud',
-    logo: 'https://logo.clearbit.com/salesforce.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com',
     tagline: 'Enterprise CRM Platform',
     matchScore: 94,
     highlights: [
@@ -91,10 +91,10 @@ const deepStackExamples = [
       'Mobile-first design for sales team productivity on-the-go.',
     ],
     integrations: [
-      { name: 'Pardot', logo: 'https://logo.clearbit.com/pardot.com' },
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
-      { name: 'DocuSign', logo: 'https://logo.clearbit.com/docusign.com' },
-      { name: 'Mailchimp', logo: 'https://logo.clearbit.com/mailchimp.com' },
+      { name: 'Pardot', logo: 'https://www.google.com/s2/favicons?sz=64&domain=pardot.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
+      { name: 'DocuSign', logo: 'https://www.google.com/s2/favicons?sz=64&domain=docusign.com' },
+      { name: 'Mailchimp', logo: 'https://www.google.com/s2/favicons?sz=64&domain=mailchimp.com' },
     ],
     security: [
       'Enterprise-grade security with Shield Platform Encryption',
@@ -114,7 +114,7 @@ const deepStackExamples = [
   {
     id: 'slack',
     name: 'Slack Enterprise Grid',
-    logo: 'https://logo.clearbit.com/slack.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com',
     tagline: 'Enterprise Communication Platform',
     matchScore: 91,
     highlights: [
@@ -129,10 +129,10 @@ const deepStackExamples = [
       'Custom retention policies and legal hold capabilities.',
     ],
     integrations: [
-      { name: 'Google Workspace', logo: 'https://logo.clearbit.com/google.com' },
-      { name: 'Microsoft Teams', logo: 'https://logo.clearbit.com/microsoft.com' },
-      { name: 'Zoom', logo: 'https://logo.clearbit.com/zoom.us' },
-      { name: 'Jira', logo: 'https://logo.clearbit.com/atlassian.com' },
+      { name: 'Google Workspace', logo: 'https://www.google.com/s2/favicons?sz=64&domain=google.com' },
+      { name: 'Microsoft Teams', logo: 'https://www.google.com/s2/favicons?sz=64&domain=microsoft.com' },
+      { name: 'Zoom', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zoom.us' },
+      { name: 'Jira', logo: 'https://www.google.com/s2/favicons?sz=64&domain=atlassian.com' },
     ],
     security: [
       'Enterprise Key Management (EKM) for data sovereignty',
@@ -152,7 +152,7 @@ const deepStackExamples = [
   {
     id: 'notion',
     name: 'Notion Enterprise',
-    logo: 'https://logo.clearbit.com/notion.so',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=notion.so',
     tagline: 'All-in-One Enterprise Workspace',
     matchScore: 89,
     highlights: [
@@ -167,10 +167,10 @@ const deepStackExamples = [
       'Custom templates and branded workspace experiences.',
     ],
     integrations: [
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
-      { name: 'Google Calendar', logo: 'https://logo.clearbit.com/google.com' },
-      { name: 'Figma', logo: 'https://logo.clearbit.com/figma.com' },
-      { name: 'GitHub', logo: 'https://logo.clearbit.com/github.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
+      { name: 'Google Calendar', logo: 'https://www.google.com/s2/favicons?sz=64&domain=google.com' },
+      { name: 'Figma', logo: 'https://www.google.com/s2/favicons?sz=64&domain=figma.com' },
+      { name: 'GitHub', logo: 'https://www.google.com/s2/favicons?sz=64&domain=github.com' },
     ],
     security: [
       'SOC 2 Type 2 compliance with regular audits',
@@ -269,9 +269,9 @@ const DeepStackPlan = ({ onViewPlan }) => {
 
 const MarketplaceMatchView = ({ onCompare, onShortlist, onSend }) => {
   const matches = [
-    { name: "Salesforce", category: "CRM", bestFor: "Enterprise", positioning: "Maturity", rating: 4.8, logo: "https://logo.clearbit.com/salesforce.com" },
-    { name: "HubSpot", category: "Marketing", bestFor: "Mid-Market", positioning: "Growth Stage", rating: 4.6, logo: "https://logo.clearbit.com/hubspot.com" },
-    { name: "Intercom", category: "Support", bestFor: "SMB", positioning: "Early Stage", rating: 4.7, logo: "https://logo.clearbit.com/intercom.com" },
+    { name: "Salesforce", category: "CRM", bestFor: "Enterprise", positioning: "Maturity", rating: 4.8, logo: "https://www.google.com/s2/favicons?sz=64&domain=salesforce.com" },
+    { name: "HubSpot", category: "Marketing", bestFor: "Mid-Market", positioning: "Growth Stage", rating: 4.6, logo: "https://www.google.com/s2/favicons?sz=64&domain=hubspot.com" },
+    { name: "Intercom", category: "Support", bestFor: "SMB", positioning: "Early Stage", rating: 4.7, logo: "https://www.google.com/s2/favicons?sz=64&domain=intercom.com" },
   ];
 
   return (

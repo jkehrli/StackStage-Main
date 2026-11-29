@@ -531,7 +531,7 @@ export default function DeepStackPlan() {
   const hubspotData = {
     name: 'HubSpot',
     tagline: 'Marketing Automation Platform',
-    logo: 'https://logo.clearbit.com/hubspot.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=hubspot.com',
     matchScore: 85,
     highlights: [
       'Achieve a 30% increase in lead conversion within the first 6 months through advanced segmentation and personalized automated campaigns.',
@@ -545,12 +545,12 @@ export default function DeepStackPlan() {
       'Multi-channel campaign management (email, social, ads).',
     ],
     integrations: [
-      { name: 'Salesforce CRM', logo: 'https://logo.clearbit.com/salesforce.com' },
-      { name: 'Shopify', logo: 'https://logo.clearbit.com/shopify.com' },
-      { name: 'Zendesk', logo: 'https://logo.clearbit.com/zendesk.com' },
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
-      { name: 'Stripe', logo: 'https://logo.clearbit.com/stripe.com' },
-      { name: 'Zoom', logo: 'https://logo.clearbit.com/zoom.us' },
+      { name: 'Salesforce CRM', logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com' },
+      { name: 'Shopify', logo: 'https://www.google.com/s2/favicons?sz=64&domain=shopify.com' },
+      { name: 'Zendesk', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zendesk.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
+      { name: 'Stripe', logo: 'https://www.google.com/s2/favicons?sz=64&domain=stripe.com' },
+      { name: 'Zoom', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zoom.us' },
     ],
     security: [
       'SOC 2 Type II Compliance',

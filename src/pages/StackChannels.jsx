@@ -48,7 +48,7 @@ const StackChannelsList = ({ onCreateNew, onOpenChannel }) => {
       lastActivity: "2 hours ago",
       members: 4,
       matchScore: 96,
-      logo: "https://logo.clearbit.com/hubspot.com"
+      logo: "https://www.google.com/s2/favicons?sz=64&domain=hubspot.com"
     },
     {
       id: 2,
@@ -58,7 +58,7 @@ const StackChannelsList = ({ onCreateNew, onOpenChannel }) => {
       lastActivity: "1 day ago",
       members: 3,
       matchScore: 92,
-      logo: "https://logo.clearbit.com/intercom.com"
+      logo: "https://www.google.com/s2/favicons?sz=64&domain=intercom.com"
     },
     {
       id: 3,
@@ -68,7 +68,7 @@ const StackChannelsList = ({ onCreateNew, onOpenChannel }) => {
       lastActivity: "1 week ago",
       members: 5,
       matchScore: 89,
-      logo: "https://logo.clearbit.com/notion.so"
+      logo: "https://www.google.com/s2/favicons?sz=64&domain=notion.so"
     }
   ];
 

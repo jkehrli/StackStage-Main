@@ -351,7 +351,7 @@ export default function NotionDeepStackPlan() {
   const notionData = {
     name: 'Notion Enterprise',
     tagline: 'All-in-One Enterprise Workspace',
-    logo: 'https://logo.clearbit.com/notion.so',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=notion.so',
     matchScore: 89,
     highlights: [
       'Centralize documentation and reduce information silos, saving 2 hours per employee per week.',
@@ -365,12 +365,12 @@ export default function NotionDeepStackPlan() {
       'Custom templates and branded workspace experiences.',
     ],
     integrations: [
-      { name: 'Slack', logo: 'https://logo.clearbit.com/slack.com' },
-      { name: 'Google Calendar', logo: 'https://logo.clearbit.com/google.com' },
-      { name: 'Figma', logo: 'https://logo.clearbit.com/figma.com' },
-      { name: 'GitHub', logo: 'https://logo.clearbit.com/github.com' },
-      { name: 'Zapier', logo: 'https://logo.clearbit.com/zapier.com' },
-      { name: 'Trello', logo: 'https://logo.clearbit.com/trello.com' },
+      { name: 'Slack', logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com' },
+      { name: 'Google Calendar', logo: 'https://www.google.com/s2/favicons?sz=64&domain=google.com' },
+      { name: 'Figma', logo: 'https://www.google.com/s2/favicons?sz=64&domain=figma.com' },
+      { name: 'GitHub', logo: 'https://www.google.com/s2/favicons?sz=64&domain=github.com' },
+      { name: 'Zapier', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zapier.com' },
+      { name: 'Trello', logo: 'https://www.google.com/s2/favicons?sz=64&domain=trello.com' },
     ],
     security: [
       'SOC 2 Type 2 compliance with regular audits',

@@ -365,7 +365,7 @@ export default function SlackDeepStackPlan() {
   const slackData = {
     name: 'Slack Enterprise Grid',
     tagline: 'Enterprise Communication Platform',
-    logo: 'https://logo.clearbit.com/slack.com',
+    logo: 'https://www.google.com/s2/favicons?sz=64&domain=slack.com',
     matchScore: 91,
     highlights: [
       'Boost team collaboration efficiency by 45% with organized channels and workflow integrations.',
@@ -379,12 +379,12 @@ export default function SlackDeepStackPlan() {
       'Custom retention policies and legal hold capabilities.',
     ],
     integrations: [
-      { name: 'Google Workspace', logo: 'https://logo.clearbit.com/google.com' },
-      { name: 'Microsoft Teams', logo: 'https://logo.clearbit.com/microsoft.com' },
-      { name: 'Zoom', logo: 'https://logo.clearbit.com/zoom.us' },
-      { name: 'Jira', logo: 'https://logo.clearbit.com/atlassian.com' },
-      { name: 'Asana', logo: 'https://logo.clearbit.com/asana.com' },
-      { name: 'Salesforce', logo: 'https://logo.clearbit.com/salesforce.com' },
+      { name: 'Google Workspace', logo: 'https://www.google.com/s2/favicons?sz=64&domain=google.com' },
+      { name: 'Microsoft Teams', logo: 'https://www.google.com/s2/favicons?sz=64&domain=microsoft.com' },
+      { name: 'Zoom', logo: 'https://www.google.com/s2/favicons?sz=64&domain=zoom.us' },
+      { name: 'Jira', logo: 'https://www.google.com/s2/favicons?sz=64&domain=atlassian.com' },
+      { name: 'Asana', logo: 'https://www.google.com/s2/favicons?sz=64&domain=asana.com' },
+      { name: 'Salesforce', logo: 'https://www.google.com/s2/favicons?sz=64&domain=salesforce.com' },
     ],
     security: [
       'Enterprise Key Management (EKM) for data sovereignty',
